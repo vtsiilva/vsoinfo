@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VSO INFO – Soluções em Informática | Aveiro</title>
+<meta name="description" content="Assistência informática para particulares e empresas: presencial em Aveiro e remoto em toda a Europa. Mais de 15 anos de experiência. Orçamentos sem compromisso via WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;800&display=swap" rel="stylesheet">
+<style>
+:root{--or:#0A8F8F;--or-d:#087575;--ink:#101E1E;--bg:#fff;--soft:#EDF5F4;--tx:#1d1d1d;--mut:#4f625f;--line:#d6e4e2;--card:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root:not([data-theme="light"]){color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1818;--soft:#142424;--tx:#e8f3f2;--mut:#9fb8b6;--line:#25403f;--card:#142424;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1818;--soft:#142424;--tx:#e8f3f2;--mut:#9fb8b6;--line:#25403f;--card:#142424;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:Outfit,system-ui,sans-serif;background:var(--bg);color:var(--tx);line-height:1.6;font-size:17px}
+a{color:inherit}
+.w{max-width:1080px;margin:0 auto;padding:0 22px}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+header{position:sticky;top:0;z-index:20;background:var(--or);color:#fff}
+header .w{display:flex;align-items:center;justify-content:space-between;height:62px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:22px;letter-spacing:-.5px}
+.brand svg{width:34px;height:34px}
+nav{display:flex;gap:22px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;opacity:.92}nav a:hover{opacity:1;text-decoration:underline}
+.btn{display:inline-flex;align-items:center;gap:10px;background:#101E1E;color:#fff;text-decoration:none;font-weight:500;padding:15px 26px;border-radius:999px 999px 6px 999px;border:0;font:inherit;font-weight:500;cursor:pointer}
+.btn:hover{background:#000;transform:translateY(-1px)}
+.btn.w2{background:#fff;color:#101E1E}
+.btn svg{width:22px;height:22px;fill:currentColor}
+.hero{background:var(--or);color:#fff;padding:76px 0 96px;position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.hero small{font-size:19px;font-weight:300;display:block;margin-bottom:12px}
+h1{font-weight:800;font-size:clamp(40px,7vw,78px);line-height:1;letter-spacing:-2.5px;margin-bottom:24px}
+.hero p{font-size:20px;max-width:520px;margin-bottom:32px;font-weight:300}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.mark{width:100%;max-width:340px;justify-self:end;animation:pop .9s cubic-bezier(.2,.9,.3,1.2) both}
+@keyframes pop{from{transform:scale(.6) rotate(-8deg);opacity:0}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.mark{animation:none}html{scroll-behavior:auto}}
+section{padding:80px 0}
+h2{font-weight:800;font-size:clamp(30px,4.5vw,46px);letter-spacing:-1.5px;line-height:1.05;margin-bottom:22px}
+.about .w{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:start}
+.years{font-weight:800;font-size:clamp(90px,16vw,170px);line-height:.85;letter-spacing:-6px;color:var(--or)}
+.years span{display:block;font-size:22px;letter-spacing:0;font-weight:500;color:var(--tx);margin-top:12px;line-height:1.3}
+.about p{color:var(--mut);margin-bottom:16px;max-width:60ch}
+.about p strong{color:var(--tx);font-weight:500}
+.soft{background:var(--soft)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:34px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:36px 36px 8px 36px;padding:34px 30px}
+.box h3{font-size:26px;font-weight:800;letter-spacing:-.8px;margin-bottom:4px}
+.box>p{color:var(--mut);font-size:15px;margin-bottom:18px}
+.box ul{list-style:none;padding:0}
+.box li{padding:10px 0 10px 30px;border-top:1px solid var(--line);position:relative}
+.box li::before{content:"";position:absolute;left:0;top:17px;width:14px;height:14px;background:var(--or);border-radius:50% 50% 2px 50%}
+.infra{background:#101E1E;color:#fff}
+.infra .w{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.infra p{color:#c3d4d2;font-weight:300;font-size:19px}
+.infra h2{color:#fff}
+.infra h2 em{font-style:normal;color:var(--or)}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
+.why div{border-top:4px solid var(--or);padding-top:14px}
+.why b{display:block;font-size:20px;font-weight:800;letter-spacing:-.5px;margin-bottom:4px}
+.why span{color:var(--mut);font-size:15px;display:block;line-height:1.45}
+.quote{background:var(--or);color:#fff}
+.quote .w{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.quote p{font-weight:300;font-size:19px;margin-bottom:12px}
+.quote h2{color:#fff}
+form{background:#fff;color:#101E1E;border-radius:36px 36px 8px 36px;padding:30px;display:grid;gap:14px}
+label{font-size:14px;font-weight:500;display:grid;gap:5px}
+input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #ddd;border-radius:12px;background:#fff;color:#101E1E;width:100%}
+textarea{min-height:90px;resize:vertical}
+form .btn{justify-content:center;background:#25D366;color:#06210f;font-weight:800}
+form .btn:hover{background:#1fbd5b}
+footer{background:#101E1E;color:#a9bdbb;padding:34px 0;font-size:15px}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;align-items:center}
+footer a{color:#fff}
+.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;width:60px;height:60px;border-radius:50% 50% 6px 50%;background:#25D366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.fab svg{width:32px;height:32px;fill:#fff}
+@media(max-width:860px){
+html{scroll-padding-top:104px}
+header .w{height:auto;flex-wrap:wrap;padding-top:10px;padding-bottom:8px;gap:6px}
+nav{width:100%;overflow-x:auto;white-space:nowrap;gap:20px;font-size:15px;padding-bottom:4px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a:last-child{background:#101E1E;padding:2px 14px;border-radius:999px 999px 4px 999px;opacity:1}
+.hero .w,.about .w,.cols,.infra .w,.quote .w{grid-template-columns:1fr}
+.mark{max-width:200px;justify-self:start;order:-1}
+.why{grid-template-columns:1fr 1fr}
+section{padding:58px 0}.hero{padding:44px 0 64px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.95L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Zm5.8 14.1c-.25.7-1.4 1.3-1.95 1.35-.5.05-1.1.07-1.8-.12a14 14 0 0 1-6.3-4.9c-.5-.7-1.3-1.9-1.3-3.2 0-1.3.7-1.9.95-2.2.25-.25.55-.3.7-.3h.5c.15 0 .35-.05.55.4.2.5.7 1.7.8 1.8.07.15.1.3 0 .5s-.15.3-.3.5l-.45.5c-.15.15-.3.3-.12.6.17.3.75 1.25 1.6 2 1.1.95 2 1.25 2.3 1.4.3.15.45.1.62-.1.2-.2.7-.8.9-1.1.2-.3.4-.25.65-.15l1.7.8c.3.15.5.22.55.35.1.1.1.65-.15 1.35Z"/></symbol>
+<symbol id="logo" viewBox="0 0 100 100"><path d="M50 2C76.5 2 98 23.5 98 50v36q0 12-12 12H50C23.5 98 2 76.5 2 50S23.5 2 50 2Z" fill="var(--b,#fff)"/><g fill="var(--r,#0A8F8F)"><circle cx="49" cy="21" r="6.5"/><rect x="46" y="25" width="6" height="12"/><ellipse cx="50" cy="57" rx="25" ry="20"/><rect x="22" y="49" width="14" height="18" rx="5"/><rect x="64" y="49" width="14" height="18" rx="5"/></g><g fill="var(--b,#fff)"><rect x="38" y="49" width="10" height="16" rx="3"/><rect x="52" y="49" width="10" height="16" rx="3"/></g></symbol>
+</defs>
+</svg>
+
+<header>
+<div class="w">
+<a class="brand" href="#topo" aria-label="VSO INFO – início"><svg><use href="#logo"/></svg>VSO INFO</a>
+<nav aria-label="Principal"><a href="#quem-somos">Quem somos</a><a href="#servicos">Serviços</a><a href="#empresas-ti">Infraestrutura</a><a href="#porque-nos">Porquê nós</a><a href="#orcamento">Orçamento</a></nav>
+</div>
+</header>
+
+<main id="topo">
+<div class="hero">
+<div class="w">
+<div>
+<small>Soluções em informática</small>
+<h1>A tecnologia a funcionar como deve ser.</h1>
+<p>Assistência informática para a sua casa ou empresa: presencial em Aveiro, com deslocações, e remota em toda a Europa. Rápida, clara e sem surpresas.</p>
+<div class="cta">
+<a class="btn" href="https://wa.me/351914019005?text=Ol%C3%A1%21%20Gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Pedir orçamento no WhatsApp</a>
+<a class="btn w2" href="#servicos">Ver serviços</a>
+</div>
+</div>
+<svg class="mark" viewBox="0 0 100 100" role="img" aria-label="Logótipo VSO INFO" style="--b:#fff;--r:#0A8F8F"><use href="#logo"/></svg>
+</div>
+</div>
+
+<section class="about" id="quem-somos">
+<div class="w">
+<div class="years">15+<span>anos de experiência em informática</span></div>
+<div>
+<h2>Quem somos</h2>
+<p>A <strong>VSO INFO</strong> tem mais de 15 anos de experiência a resolver problemas informáticos de particulares e empresas. Já vimos de tudo: do portátil que não arranca ao servidor que não pode parar.</p>
+<p>Trabalhamos com atendimento personalizado e explicamos tudo em linguagem simples. Diagnosticamos primeiro, dizemos o que é preciso e só avançamos com a sua aprovação, para que o orçamento seja sempre claro e justo.</p>
+<p>O nosso objetivo é simples: que o seu equipamento funcione bem e que você possa dedicar-se ao que realmente importa.</p>
+</div>
+</div>
+</section>
+
+<section class="soft" id="servicos">
+<div class="w">
+<h2>Serviços</h2>
+<p style="color:var(--mut);max-width:56ch">Seja em casa ou no escritório, temos a solução certa para si.</p>
+<div class="cols">
+<div class="box">
+<h3>Para particulares</h3>
+<p>Para o seu computador de casa.</p>
+<ul>
+<li>Diagnóstico e reparação de computadores</li>
+<li>Formatação e instalação do Windows</li>
+<li>Remoção de vírus e programas indesejados</li>
+<li>Limpeza e manutenção de computadores</li>
+<li>Melhorias de desempenho (SSD, RAM, etc.)</li>
+<li>Montagem e atualização de PCs</li>
+<li>Resolução de problemas de software e hardware</li>
+<li>Configuração e instalação de programas</li>
+</ul>
+</div>
+<div class="box">
+<h3>Para empresas</h3>
+<p>Para que o seu negócio não pare.</p>
+<ul>
+<li>Suporte informático empresarial</li>
+<li>Gestão e manutenção de infraestrutura de TI</li>
+<li>Instalação e configuração de redes</li>
+<li>Servidores e sistemas de backup</li>
+<li>Segurança informática e proteção de dados</li>
+<li>Consultoria e soluções tecnológicas</li>
+<li>Manutenção preventiva e corretiva</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="infra" id="empresas-ti">
+<div class="w">
+<h2>Infraestrutura <em>de TI</em></h2>
+<p>Planeamento, implementação, configuração e manutenção de infraestruturas tecnológicas para garantir o bom funcionamento da sua empresa. Redes estáveis, dados protegidos e equipamentos a trabalhar sem falhas.</p>
+</div>
+</section>
+
+<section id="porque-nos">
+<div class="w">
+<h2>Porquê a VSO INFO</h2>
+<div class="why">
+<div><b>Atendimento personalizado</b><span>Ouvimos o seu problema e adaptamos a solução.</span></div>
+<div><b>Qualidade e confiança</b><span>Mais de 15 anos de trabalho feito com rigor.</span></div>
+<div><b>Rápido e eficiente</b><span>Menos tempo parado, mais tempo a trabalhar.</span></div>
+<div><b>Preços competitivos</b><span>Orçamento claro, antes de qualquer intervenção.</span></div>
+</div>
+<p style="margin-top:34px;color:var(--mut);max-width:64ch">Atendimento <strong style="color:var(--tx);font-weight:500">presencial em Aveiro</strong>, com possibilidade de <strong style="color:var(--tx);font-weight:500">deslocações</strong> até si. Também prestamos <strong style="color:var(--tx);font-weight:500">suporte remoto a toda a Europa</strong>, sem que tenha de sair de casa ou do escritório.</p>
+</div>
+</section>
+
+<section class="quote" id="orcamento">
+<div class="w">
+<div>
+<h2>Orçamentos sem compromisso</h2>
+<p>Conte-nos o que se passa e respondemos diretamente no seu WhatsApp.</p>
+<p>Prefere falar já? <a href="https://wa.me/351914019005" target="_blank" rel="noopener"><strong>+351 914 019 005</strong></a></p>
+</div>
+<form id="f">
+<label>O seu nome<input id="n" required autocomplete="name"></label>
+<label>Tipo de serviço
+<select id="t">
+<option>Computador de casa (particular)</option>
+<option>Suporte para a minha empresa</option>
+<option>Redes / servidores / backup</option>
+<option>Outro assunto</option>
+</select></label>
+<label>Descreva o problema<textarea id="m" placeholder="Ex.: o portátil está muito lento e demora a ligar"></textarea></label>
+<a class="btn" id="go" href="https://wa.me/351914019005" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Enviar para o WhatsApp</a>
+</form>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="w">
+<div><strong style="color:#fff">VSO INFO</strong> – Soluções em Informática · Presencial em Aveiro · Remoto em toda a Europa</div>
+<div><a href="https://wa.me/351914019005" target="_blank" rel="noopener">WhatsApp</a> &nbsp; <a href="https://www.instagram.com/vsoinfo" target="_blank" rel="noopener">Instagram</a></div>
+</div>
+</footer>
+
+<a class="fab" href="https://wa.me/351914019005?text=Ol%C3%A1%21%20Gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg><use href="#wa"/></svg></a>
+
+<script>
+var f=document.getElementById('f'),g=document.getElementById('go'),n=document.getElementById('n'),t=document.getElementById('t'),m=document.getElementById('m');
+function build(){
+var txt='Olá! Sou '+(n.value.trim()||'cliente')+'. Gostaria de um orçamento.\nServiço: '+t.value+(m.value.trim()?'\nPedido: '+m.value.trim():'');
+g.href='https://wa.me/351914019005?text='+encodeURIComponent(txt);
+}
+f.addEventListener('input',build);f.addEventListener('change',build);build();
+g.addEventListener('click',function(e){
+build();
+if(!n.value.trim()){e.preventDefault();n.focus();if(n.reportValidity)n.reportValidity();}
+});
+f.addEventListener('submit',function(e){e.preventDefault();g.click();});
+</script>
+</body>
+</html>
